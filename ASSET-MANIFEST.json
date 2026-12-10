@@ -1,0 +1,32 @@
+[
+  {
+    "file": "public/assets/3fe7bbd1-c82f-47ae-89c1-1720ae79f387/cities_1.geojson",
+    "bytes": 1021905,
+    "sha256": "1332bb5775bd3fa7090a0e6d638c05298a141564c61e26337f8ee64dbf8ebb89"
+  },
+  {
+    "file": "public/assets/ac00a6ee-1d15-40de-bc20-7db60c144be3/cities_2.geojson",
+    "bytes": 8820454,
+    "sha256": "4e40ea929175c0eb25af902b65e5c11b42a2cb8c56348a97590064e4fc5ad489"
+  },
+  {
+    "file": "public/assets/9d746051-cc10-45f6-9879-12aadae3a2ec/mountains_1.geojson",
+    "bytes": 6535593,
+    "sha256": "de2c7379263b4f0dd385b33e7cefcf93c0f9c06ffd3a42e4da56665492f85848"
+  },
+  {
+    "file": "public/assets/709dffcc-3e91-473d-b586-66b2844fb1b4/mountains_2.geojson",
+    "bytes": 11427665,
+    "sha256": "3b2876a4b5f2aa4aebb26c4a144188852e0fe404bd36525e3f698673e113b99f"
+  },
+  {
+    "file": "public/assets/d416b378-6336-4b07-a51c-79514c49bed2/poi_1.geojson",
+    "bytes": 11291373,
+    "sha256": "981bd2749e73d0fa26e298627ea0f4a155341d73a4f15cb5107bf0169a8f4607"
+  },
+  {
+    "file": "public/assets/8416cc36-dbd0-4e1c-bf5d-34cfa5eeeb9a/poi_2.geojson",
+    "bytes": 11214002,
+    "sha256": "4d53c582f31ecc8a8091d843815213aff8e8e0af61fa2a80112b1eea2a17f945"
+  }
+]
